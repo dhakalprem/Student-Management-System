@@ -2,7 +2,7 @@ USE [StudentSystem]
 GO
 
 
-/****** Object:  StoredProcedure [dbo].[USP_USER_UPDATE]    Script Date: 01/30/2019 12:46:37 ******/
+/****** Object:  StoredProcedure [dbo].[USP_USER_UPDATE]    Script Date: 04/15/2014 02:15:10 ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -18,7 +18,7 @@ BEGIN
 UPDATE USERMST SET PASSWORD=@PASS WHERE  ID=@ID
 END
 GO
-/****** Object:  StoredProcedure [dbo].[USP_USER_SELECT]    Script Date: 01/30/2019 12:46:37 ******/
+/****** Object:  StoredProcedure [dbo].[USP_USER_SELECT]    Script Date: 04/15/2014 02:15:10 ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -34,7 +34,7 @@ SELECT * FROM USERMST
 
 END
 GO
-/****** Object:  StoredProcedure [dbo].[USP_USER_INSERT]    Script Date: 01/30/2019 12:46:37 ******/
+/****** Object:  StoredProcedure [dbo].[USP_USER_INSERT]    Script Date: 04/15/2014 02:15:10 ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -53,7 +53,7 @@ INSERT INTO USERMST VALUES(@NAME,@PASS,GETDATE())
 
 END
 GO
-/****** Object:  StoredProcedure [dbo].[USP_USER_DELETE]    Script Date: 01/30/2019 12:46:37 ******/
+/****** Object:  StoredProcedure [dbo].[USP_USER_DELETE]    Script Date: 04/15/2014 02:15:10 ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -71,7 +71,7 @@ DELETE FROM USERMST WHERE ID=@ID
 
 END
 GO
-/****** Object:  StoredProcedure [dbo].[USP_TEACHER_UPDATE]    Script Date: 01/30/2019 12:46:37 ******/
+/****** Object:  StoredProcedure [dbo].[USP_TEACHER_UPDATE]    Script Date: 04/15/2014 02:15:10 ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -93,7 +93,7 @@ UPDATE TEACHERMST SET TEACHERNAME=@NAME,QULIFICATION=@QULI,SUBJECT=@SUB WHERE ID
 
 END
 GO
-/****** Object:  StoredProcedure [dbo].[USP_TEACHER_SELECT_BYID]    Script Date: 01/30/2019 12:46:37 ******/
+/****** Object:  StoredProcedure [dbo].[USP_TEACHER_SELECT_BYID]    Script Date: 04/15/2014 02:15:10 ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -110,7 +110,7 @@ SELECT * FROM TEACHERMST where id=@id
 
 END
 GO
-/****** Object:  StoredProcedure [dbo].[USP_TEACHER_SELECT]    Script Date: 01/30/2019 12:46:37 ******/
+/****** Object:  StoredProcedure [dbo].[USP_TEACHER_SELECT]    Script Date: 04/15/2014 02:15:10 ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -126,7 +126,7 @@ SELECT * FROM TEACHERMST
 
 END
 GO
-/****** Object:  StoredProcedure [dbo].[USP_TEACHER_INSERT]    Script Date: 01/30/2019 12:46:37 ******/
+/****** Object:  StoredProcedure [dbo].[USP_TEACHER_INSERT]    Script Date: 04/15/2014 02:15:10 ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -148,7 +148,7 @@ INSERT INTO TEACHERMST VALUES(@NAME,@QULI,@SUB)
 
 END
 GO
-/****** Object:  StoredProcedure [dbo].[USP_STUDENT_UPDATE_WITH_FEES]    Script Date: 01/30/2019 12:46:37 ******/
+/****** Object:  StoredProcedure [dbo].[USP_STUDENT_UPDATE_WITH_FEES]    Script Date: 04/15/2014 02:15:10 ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -179,7 +179,7 @@ WHERE ID=@ID
 
 END
 GO
-/****** Object:  StoredProcedure [dbo].[USP_STUDENT_SELECT_CANCEL]    Script Date: 01/30/2019 12:46:37 ******/
+/****** Object:  StoredProcedure [dbo].[USP_STUDENT_SELECT_CANCEL]    Script Date: 04/15/2014 02:15:10 ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -193,7 +193,7 @@ SELECT * FROM  STUDENTMST WHERE STATUS=0
 
 END
 GO
-/****** Object:  StoredProcedure [dbo].[USP_STUDENT_SELECT_BYID]    Script Date: 01/30/2019 12:46:37 ******/
+/****** Object:  StoredProcedure [dbo].[USP_STUDENT_SELECT_BYID]    Script Date: 04/15/2014 02:15:10 ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -209,7 +209,7 @@ SELECT * FROM STUDENTMST where id=@id
 
 END
 GO
-/****** Object:  StoredProcedure [dbo].[USP_STUDENT_SELECT]    Script Date: 01/30/2019 12:46:37 ******/
+/****** Object:  StoredProcedure [dbo].[USP_STUDENT_SELECT]    Script Date: 04/15/2014 02:15:10 ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -225,7 +225,7 @@ SELECT * FROM STUDENTMST
 
 END
 GO
-/****** Object:  StoredProcedure [dbo].[USP_STUDENT_SEARCH_BY_TEACHER_AND_FEES]    Script Date: 01/30/2019 12:46:37 ******/
+/****** Object:  StoredProcedure [dbo].[USP_STUDENT_SEARCH_BY_TEACHER_AND_FEES]    Script Date: 04/15/2014 02:15:10 ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -352,7 +352,7 @@ END
 END
 END
 GO
-/****** Object:  StoredProcedure [dbo].[USP_STUDENT_SEARCH_BY_TEACHER]    Script Date: 01/30/2019 12:46:37 ******/
+/****** Object:  StoredProcedure [dbo].[USP_STUDENT_SEARCH_BY_TEACHER]    Script Date: 04/15/2014 02:15:10 ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -482,7 +482,7 @@ END
 
 END
 GO
-/****** Object:  StoredProcedure [dbo].[USP_STUDENT_SEARCH_BY_FEES]    Script Date: 01/30/2019 12:46:37 ******/
+/****** Object:  StoredProcedure [dbo].[USP_STUDENT_SEARCH_BY_FEES]    Script Date: 04/15/2014 02:15:10 ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -610,7 +610,7 @@ END
 
 END
 GO
-/****** Object:  StoredProcedure [dbo].[USP_STUDENT_SEARCH]    Script Date: 01/30/2019 12:46:37 ******/
+/****** Object:  StoredProcedure [dbo].[USP_STUDENT_SEARCH]    Script Date: 04/15/2014 02:15:10 ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -736,7 +736,7 @@ END
 
 END
 GO
-/****** Object:  StoredProcedure [dbo].[USP_STUDENT_INSERT]    Script Date: 01/30/2019 12:46:37 ******/
+/****** Object:  StoredProcedure [dbo].[USP_STUDENT_INSERT]    Script Date: 04/15/2014 02:15:10 ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -770,7 +770,7 @@ INSERT INTO STUDENTMST VALUES(@NAME,@SURENAME,@ADDRESS, @PIN, @CONTACT, @EMAIL,@
 
 END
 GO
-/****** Object:  StoredProcedure [dbo].[USP_STUDENT_DELETE]    Script Date: 01/30/2019 12:46:37 ******/
+/****** Object:  StoredProcedure [dbo].[USP_STUDENT_DELETE]    Script Date: 04/15/2014 02:15:10 ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -785,7 +785,7 @@ DELETE FROM STUDENTMST WHERE ID=@ID
 
 END
 GO
-/****** Object:  StoredProcedure [dbo].[USP_STUDENT_CANCEL]    Script Date: 01/30/2019 12:46:37 ******/
+/****** Object:  StoredProcedure [dbo].[USP_STUDENT_CANCEL]    Script Date: 04/15/2014 02:15:10 ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -800,7 +800,7 @@ UPDATE STUDENTMST SET STATUS=0 WHERE ID=@ID
 
 END
 GO
-/****** Object:  StoredProcedure [dbo].[USP_STUDENT_ACTIVE]    Script Date: 01/30/2019 12:46:37 ******/
+/****** Object:  StoredProcedure [dbo].[USP_STUDENT_ACTIVE]    Script Date: 04/15/2014 02:15:10 ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -815,7 +815,7 @@ UPDATE STUDENTMST SET STATUS=1 WHERE ID=@ID
 
 END
 GO
-/****** Object:  StoredProcedure [dbo].[USP_COURSE_UPDATE]    Script Date: 01/30/2019 12:46:37 ******/
+/****** Object:  StoredProcedure [dbo].[USP_COURSE_UPDATE]    Script Date: 04/15/2014 02:15:10 ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -836,7 +836,7 @@ UPDATE COURSEMST SET COURSENAME=@NAME,COURSEFEES=@FEES,DURATION=@DURATION WHERE 
 
 END
 GO
-/****** Object:  StoredProcedure [dbo].[USP_COURSE_SELECT_BYID]    Script Date: 01/30/2019 12:46:37 ******/
+/****** Object:  StoredProcedure [dbo].[USP_COURSE_SELECT_BYID]    Script Date: 04/15/2014 02:15:10 ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -852,7 +852,7 @@ SELECT * FROM COURSEMST where cid=@id
 
 END
 GO
-/****** Object:  StoredProcedure [dbo].[USP_COURSE_SELECT]    Script Date: 01/30/2019 12:46:37 ******/
+/****** Object:  StoredProcedure [dbo].[USP_COURSE_SELECT]    Script Date: 04/15/2014 02:15:10 ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -868,7 +868,7 @@ SELECT * FROM COURSEMST
 
 END
 GO
-/****** Object:  StoredProcedure [dbo].[USP_COURSE_INSERT]    Script Date: 01/30/2019 12:46:37 ******/
+/****** Object:  StoredProcedure [dbo].[USP_COURSE_INSERT]    Script Date: 04/15/2014 02:15:10 ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
